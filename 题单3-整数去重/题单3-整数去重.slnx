@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单3-整数去重/题单3-整数去重.vcxproj" Id="1c20bffd-a3af-4a97-b523-9ff5f1a7ad84" />
+</Solution>

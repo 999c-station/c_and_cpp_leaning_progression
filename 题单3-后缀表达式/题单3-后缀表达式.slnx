@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单3-后缀表达式/题单3-后缀表达式.vcxproj" />
+</Solution>

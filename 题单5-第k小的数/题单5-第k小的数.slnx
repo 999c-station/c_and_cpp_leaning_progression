@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单5-第k小的数/题单5-第k小的数.vcxproj" Id="cc26a424-1999-41ac-a8ae-500e20a064d1" />
+</Solution>

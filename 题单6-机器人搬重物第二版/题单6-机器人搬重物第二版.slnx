@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单6-机器人搬重物第二版/题单6-机器人搬重物第二版.vcxproj" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单4-阶乘数码/题单4-阶乘数码.vcxproj" />
+</Solution>

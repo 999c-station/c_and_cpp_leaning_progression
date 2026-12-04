@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="找素数/找素数.vcxproj" Id="68b50068-9ea5-4e77-860d-33f8d5faf60c" />
+</Solution>

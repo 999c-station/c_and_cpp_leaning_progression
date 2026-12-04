@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="P1424小鱼的航程/P1424小鱼的航程.vcxproj" />
+</Solution>

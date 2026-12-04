@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="P1304哥德巴赫猜想/P1304哥德巴赫猜想.vcxproj" />
+</Solution>

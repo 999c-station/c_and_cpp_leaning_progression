@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单4-阶乘之和/题单4-阶乘之和.vcxproj" Id="e9f48227-d5b8-4400-a732-3d220f26dc08" />
+</Solution>

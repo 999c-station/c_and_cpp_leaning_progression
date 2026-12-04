@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单3-不重复数字/题单3-不重复数字.vcxproj" Id="d7367bce-359d-425c-8960-8d25f2628b09" />
+</Solution>

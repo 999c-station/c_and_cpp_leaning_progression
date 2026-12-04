@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单6-01迷宫内存优化/题单6-01迷宫内存优化.vcxproj" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单4-回文数/题单4-回文数.vcxproj" Id="d1e1ae0d-9750-49e7-8397-70b991b3c337" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="题单5-排序+逆序数/题单5-排序+逆序数.vcxproj" />
+</Solution>

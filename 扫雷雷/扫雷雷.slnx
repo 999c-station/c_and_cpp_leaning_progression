@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="扫雷雷/扫雷雷.vcxproj" Id="467da9cc-d2ce-4832-9a3f-5c0ca19cc2c2" />
+</Solution>
