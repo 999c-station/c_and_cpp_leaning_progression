@@ -7,56 +7,40 @@
 using namespace std;
 int main()
 {
-	int n,x=0;
-	cin >> n;
-	int y = n / 2 ;
-	vector<int>temp(n, 0);
-	vector<vector<int>>box(n, temp);
-	box[x][y] = 1;
-	for (int i = 2;i <= n * n;i++)
+	int t;
+	cin >> t;
+	for (int i = 0;i < t;i++)
 	{
-		if (x == 0 && y != n - 1)
+		string input, str;
+		cin >> input;
+		bool judge = false;
+		if (input[0] == '1')
 		{
-			x = n - 1;
-			y += 1;
-			box[x][y] = i;
+			if (input[1] == '3')
+			{
+				if (input[2] != '9')
+					judge = true;
+			}
+			else if (input[1] == '5')
+			{
+				if (input[2] == '3' || input[2] == '5' || input[2] == '6')
+					judge = true;
+			}
+			else if (input[1] == '8')
+			{
+				if (input[2] == '0' || input[2] == '1' || input[2] == '9' || input[2] == '2' || input[2] == '3' || input[2] == '4')
+					judge = true;
+			}
 		}
-		else if (y == n - 1 && x != 0)
+		if (judge)
 		{
-			y = 0;
-			x -= 1;
-			box[x][y] = i;
-		}
-		else if (x == 0 && y == n - 1)
-		{
-			x++;
-			box[x][y] = i;
+			cout << 6;
+			for (int j = 6;j <= 10;j++)
+				cout << input[j];
 		}
 		else
-		{
-			if (box[x - 1][y + 1] == 0)
-			{
-				x--;
-				y++;
-				box[x][y] = i;
-			}
-			else
-			{
-				x++;
-				box[x][y] = i;
-			}
-		}
-	}
-	for (int i = 0;i < n;i++)
-	{
-		for (int j = 0;j < n;j++)
-		{
-			cout << box[i][j];
-			if (j == n - 1)
-				cout << '\n';
-			else
-				cout << ' ';
-		}
+			cout << "error";
+		cout << '\n';
 	}
 	return 0;
 }

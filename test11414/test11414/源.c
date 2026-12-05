@@ -1,35 +1,64 @@
-#define _CRT_SECURE_NO_WARNINGS
-#include<math.h>
-#include<stdio.h>
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+int islegal(char number[])
+{
+	// 判断手机号合法性
+	char threes[18][5] = { "133","153","180","181","189","130","131","132","155","156","134","135","136","137","138","182","183","184" };
+
+	// 补齐判断
+/********** Write your code here! **********/
+	char* p = threes, * pend = threes;
+	int judge = 0;
+	pend += 18 * 3;
+	while (p != pend)
+	{
+		if (strncmp(p, number, 3))
+		{
+			judge = 1;
+			break;
+		}
+	}
+	return judge;
+
+
+
+/*******************************************/
+} // islegal函数结束
+
+// 计算短号函数
+int update(char number[], char short_number[])
+{
+	if (!islegal(number)) // 非法
+		return 0;
+
+	// 补齐短号代码
+/********** Write your code here! **********/
+	else
+	{
+		short_number[0] = '6';
+		for (int i = 1;i <= 5;i++)
+			short_number[i] = number[i + 5];
+		return 1;
+	}
+
+
+
+/*******************************************/
+} // update函数结束
+
+// 主函数
 int main()
 {
 	int t;
+	char number[20], short_number[10];
+
 	scanf("%d", &t);
-	for (int i = 0;i < t;i++)
+	while (t--)
 	{
-		int n, m;
-		scanf("%d%d", &n, &m);
-		int hang=0, lie=0;
-		float num, minnum;
-		for (int a = 0;a < n;a++)
-		{
-			for (int b = 0;b < m;b++)
-			{
-				if (a == 0 && b == 0)
-					scanf("%f", &minnum);
-				else
-				{
-					scanf("%f", &num);
-					if(num<minnum)
-					{
-						minnum = num;
-						hang = a;
-						lie = b;
-					}
-				}
-			}
-		}
-		printf("%g %d %d\n", minnum, hang + 1, lie + 1);
+		scanf("%s", &number);
+		printf("%s\n", (update(number, short_number) ? short_number : "error"));
 	}
 	return 0;
 }
