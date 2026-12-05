@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="简单排序/简单排序.vcxproj" Id="000bee3d-3b64-4895-b5c0-2901f434c7ce" />
-</Solution>

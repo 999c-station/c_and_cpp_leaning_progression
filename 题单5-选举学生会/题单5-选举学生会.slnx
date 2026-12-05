@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="题单5-选举学生会/题单5-选举学生会.vcxproj" />
-</Solution>

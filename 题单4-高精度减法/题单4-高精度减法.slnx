@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="题单4-高精度减法/题单4-高精度减法.vcxproj" />
-</Solution>

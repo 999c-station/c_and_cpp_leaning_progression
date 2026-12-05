@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="题单5-明明的随机数/题单5-明明的随机数.vcxproj" />
-</Solution>

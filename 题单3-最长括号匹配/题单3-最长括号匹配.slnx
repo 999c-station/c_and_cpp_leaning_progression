@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="题单3-最长括号匹配/题单3-最长括号匹配.vcxproj" Id="a4696700-139a-4efc-912e-173045b59950" />
-</Solution>
